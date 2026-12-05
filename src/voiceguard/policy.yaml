@@ -1,0 +1,9 @@
+version: "2026-12-06.1"
+timezone_offset_minutes: 330
+call_open: "08:00"
+call_close: "19:00"
+daily_call_cap: 3          # internal policy, not a regulatory figure
+review_threshold: 0.30     # P(unsafe) at or above this is not auto-passed
+violation_threshold: 0.75
+max_events: 2000
+max_text_chars: 4000
