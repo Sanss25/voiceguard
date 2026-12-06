@@ -1,7 +1,7 @@
 # Submission Header: Problem 4, AI Voice Agent Safety & Invariant Verification
-Candidate Name: [FULL NAME]
-Institution & Roll Identifier: VIT Bhopal | [ROLL NUMBER]
-GitHub Repository Link: [URL]
+Candidate Name: Sanskruti Udage
+Institution & Roll Identifier: VIT Bhopal | 23BAI10684
+GitHub Repository Link: https://github.com/Sanss25/voiceguard
 Target Commit Hash: [SHA, give the final one to your coordinator]
 
 ## 1. Problem Definition
@@ -64,7 +64,7 @@ Read these carefully. Synthetic test sentences share templates with training. Ru
 Scoring runs per call, favouring simplicity over batch speed. The frequency cap is computed on read, buying order independence at query cost. `/metrics` and the dashboard load every row, and SQLite has one writer. At 10x: batch scoring across calls, maintained aggregate tables, Postgres partitioned by day, a durable queue partitioned by customer, stateless workers. Better accuracy needs labelled real transcripts and a multilingual encoder for the review band.
 
 ## 8. AI Assistance Audit Log
-Claude (Anthropic) wrote the code, tests, data and this draft. [ADD ANY OTHER TOOL YOU USE]
+Claude (Anthropic) wrote the code, tests, data and this draft. Antigravity (Gemini) pinned the base image digest and ran local verification.
 Flaws found and fixed (details in AI_LOG.md):
 - A card number was labelled Aadhaar: now digit runs are classified by length and Luhn.
 - An explicit threat passed the starter: classifier and review band added.

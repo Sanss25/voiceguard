@@ -1,6 +1,7 @@
 # AI assistance log
 
 Tool: Claude (Anthropic) wrote the starter and the first full build.
+Tool: Antigravity (Gemini) verified the suite locally, pinned the Docker base image digest, and audited the submission docs.
 
 ## Real defects found in AI-written code
 1. Starter Aadhaar regex matched the first 12 digits of a 16-digit card number and labelled it Aadhaar.
